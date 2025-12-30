@@ -1,0 +1,10 @@
+Package: ghost-mirror-pro
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Ghost Mirror <dev@ghostmirror.app>
+Depends: bash, python3, adb
+Recommends: scrcpy, ffmpeg, pulseaudio
+Description: Android mirroring and control platform with GUI
+ Ghost Mirror Pro provides wireless Android mirroring and control.
